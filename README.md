@@ -6,9 +6,9 @@
 
 </div>
 
-✨ All games: https://eliz-studios.fr/#games
+✨ All games: https://eliz-studios.fr/games/
 
-🚀 All apps: https://eliz-studios.fr/#apps
+🚀 All apps: https://eliz-studios.fr/apps/
 
 <div align="center">
 
